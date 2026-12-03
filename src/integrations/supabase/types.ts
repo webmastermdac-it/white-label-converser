@@ -21,6 +21,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           embedding_dimensions?: number
           embedding_provider?: string
@@ -45,6 +46,7 @@ export type Database = {
           updated_at: string
           widget_script_url: string
         }
+        ComputedFields: never
         Insert: {
           app_name?: string
           footer_text?: string | null
@@ -74,6 +76,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           access_token: string
           bot_id: string
@@ -115,6 +118,7 @@ export type Database = {
           started_at: string
           summary: string | null
         }
+        ComputedFields: never
         Insert: {
           bot_id?: string | null
           client_id: string
@@ -175,7 +179,7 @@ export type Database = {
           fallback_message: string | null
           fallback_msg_en: string | null
           fallback_msg_it: string | null
-          hotel_profile: Json
+          hotel_profile: NonNullable<Json>
           id: string
           inactivity_timeout_minutes: number
           instagram_access_token: string | null
@@ -208,6 +212,7 @@ export type Database = {
           welcome_msg_en: string | null
           welcome_msg_it: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar?: string | null
           background_color?: string | null
@@ -222,7 +227,7 @@ export type Database = {
           fallback_message?: string | null
           fallback_msg_en?: string | null
           fallback_msg_it?: string | null
-          hotel_profile?: Json
+          hotel_profile?: NonNullable<Json>
           id?: string
           inactivity_timeout_minutes?: number
           instagram_access_token?: string | null
@@ -269,7 +274,7 @@ export type Database = {
           fallback_message?: string | null
           fallback_msg_en?: string | null
           fallback_msg_it?: string | null
-          hotel_profile?: Json
+          hotel_profile?: NonNullable<Json>
           id?: string
           inactivity_timeout_minutes?: number
           instagram_access_token?: string | null
@@ -325,6 +330,7 @@ export type Database = {
           stripe_subscription_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -369,6 +375,7 @@ export type Database = {
           sync_status: string
           webhook_secret: string | null
         }
+        ComputedFields: never
         Insert: {
           api_key?: string | null
           api_secret?: string | null
@@ -425,6 +432,7 @@ export type Database = {
           template_id: string
           template_type: string
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           changed_by: string
@@ -467,6 +475,7 @@ export type Database = {
           updated_at: string
           updated_by: string | null
         }
+        ComputedFields: never
         Insert: {
           html_body?: string
           id?: string
@@ -496,6 +505,7 @@ export type Database = {
           question: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer: string
           chatbot_id: string
@@ -532,6 +542,7 @@ export type Database = {
           id: string
           question: string | null
         }
+        ComputedFields: never
         Insert: {
           action?: string | null
           answer?: string | null
@@ -563,6 +574,7 @@ export type Database = {
           instagram_sender_username: string | null
           message: string
         }
+        ComputedFields: never
         Insert: {
           bot_id?: string | null
           client_id: string
@@ -602,6 +614,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           chatbot_id: string
           chunk_count?: number
@@ -656,6 +669,7 @@ export type Database = {
           metadata: Json | null
           token_count: number
         }
+        ComputedFields: never
         Insert: {
           chatbot_id: string
           chunk_index?: number
@@ -714,6 +728,7 @@ export type Database = {
           transcript: Json | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           booking?: Json | null
           bot_id?: string | null
@@ -801,6 +816,7 @@ export type Database = {
           stripe_price_year: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           advanced_analytics?: boolean
           calendly_integration?: boolean
@@ -876,6 +892,7 @@ export type Database = {
           tags: string[] | null
           variants: Json | null
         }
+        ComputedFields: never
         Insert: {
           categories?: string[] | null
           client_id: string
@@ -936,6 +953,7 @@ export type Database = {
           language: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           created_at?: string
@@ -976,6 +994,7 @@ export type Database = {
           response_generated: string | null
           response_time_ms: number | null
         }
+        ComputedFields: never
         Insert: {
           chatbot_id: string
           chunks_retrieved?: Json | null
@@ -1019,6 +1038,7 @@ export type Database = {
           id: string
           request_id: string
         }
+        ComputedFields: never
         Insert: {
           author: string
           body: string
@@ -1079,6 +1099,7 @@ export type Database = {
           staff_reply: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           bot_id: string
           category: string
@@ -1142,6 +1163,7 @@ export type Database = {
           stripe_session_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           admin_notes?: string | null
           amount_cents?: number
@@ -1195,6 +1217,7 @@ export type Database = {
           started_at: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           ended_at?: string | null
@@ -1235,6 +1258,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -1255,9 +1279,10 @@ export type Database = {
           event: string
           id: string
           lead_id: string | null
-          meta: Json
+          meta: NonNullable<Json>
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           bot_id: string
           client_id: string
@@ -1265,7 +1290,7 @@ export type Database = {
           event: string
           id?: string
           lead_id?: string | null
-          meta?: Json
+          meta?: NonNullable<Json>
           session_id: string
         }
         Update: {
@@ -1275,7 +1300,7 @@ export type Database = {
           event?: string
           id?: string
           lead_id?: string | null
-          meta?: Json
+          meta?: NonNullable<Json>
           session_id?: string
         }
         Relationships: [
